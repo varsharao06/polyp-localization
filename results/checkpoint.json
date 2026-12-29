@@ -1,0 +1,15 @@
+{
+  "evaluation": "best.pt revalidation on the same validation split",
+  "training_images": 800,
+  "validation_images": 200,
+  "validation_instances": 213,
+  "mask_reference": "bounding box corners",
+  "box_precision": 0.916,
+  "box_recall": 0.831,
+  "box_map50": 0.901,
+  "box_map50_95": 0.692,
+  "rectangle_precision": 0.908,
+  "rectangle_recall": 0.826,
+  "rectangle_map50": 0.899,
+  "rectangle_map50_95": 0.679
+}

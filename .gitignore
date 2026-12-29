@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/*.py
+!/experiment.ipynb
+!/requirements.txt
+!/training.png
+!/results/
+!/results/epochs.csv
+!/results/checkpoint.json

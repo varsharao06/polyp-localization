@@ -8,3 +8,5 @@
 !/results/
 !/results/epochs.csv
 !/results/checkpoint.json
+!/THROUGHPUT.md
+!/video_run.txt
